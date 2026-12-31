@@ -1,28 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://zanoniweb.github.io/jzdesenvolvedorweb/</loc>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://zanoniweb.github.io/jzdesenvolvedorweb/sobremim.html</loc>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/sobremim.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zanoniweb.github.io/jzdesenvolvedorweb/projetos.html</loc>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/projetos.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://zanoniweb.github.io/jzdesenvolvedorweb/formacao.html</loc>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/formacao.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zanoniweb.github.io/jzdesenvolvedorweb/contato.html</loc>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/contato.html</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/acesso.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://zaniweb.github.io/jzdesenvolvedorweb/contrato.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>
