@@ -1,13 +1,48 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <meta name="google-site-verification" content="furJprWC6d3oIK5uqM2ay4sBAFBkGKYSRJ1wqvWfbgA" />
 
-    <meta name="google-site-verification" content="furJprWC6d3oIK5uqM2ay4sBAFBkGKYSRJ1wqvWfbgA"/>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DESENVOLVEDOR: JULIANO ZANONI</title>
-    
+    <title>Juliano Zanoni | Desenvolvedor Web, Sistemas e Banco de Dados</title>
+    <meta name="description" content="Portfólio de Juliano Zanoni: desenvolvimento web, sistemas, bancos de dados (SQL, MySQL, MariaDB), HTML, CSS, JavaScript, PHP e Python. Idealizador do Portal Zanoni.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://zanoniweb.github.io/jzdesenvolvedorweb/">
+
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Juliano Zanoni | Desenvolvedor Web e Sistemas">
+    <meta property="og:description" content="Portfólio profissional de Juliano Zanoni: web design, programação, bancos de dados e Portal Zanoni.">
+    <meta property="og:url" content="https://zanoniweb.github.io/jzdesenvolvedorweb/">
+    <meta property="og:image" content="https://zanoniweb.github.io/jzdesenvolvedorweb/img/zanoni.1.png">
+
+    <!-- Dados Estruturados (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Juliano Zanoni",
+      "jobTitle": "Desenvolvedor Web e de Sistemas",
+      "url": "https://zanoniweb.github.io/jzdesenvolvedorweb/",
+      "sameAs": [
+        "https://github.com/zanoniweb",
+        "https://www.linkedin.com/in/juliano-zanoni-6777852bb"
+      ],
+      "knowsAbout": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "SQL",
+        "MySQL",
+        "MariaDB"
+      ]
+    }
+    </script>
+
     <style>
         /* Reset básico e estilos gerais */
         * {
@@ -41,16 +76,20 @@
             justify-content: space-between;
             position: relative;
         }
-        
-        header h1 {
-            font-family: 'Times New Roman', cursive;
+
+        .brand {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
             font-size: 28px;
             margin: 0;
             display: flex;
             align-items: center;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
         }
-        
-        header h1 img {
+
+        .brand img {
             height: 45px;
             width: auto;
             margin-left: 10px;
@@ -93,16 +132,18 @@
             background-color: #111;
             border: 2px solid #f00;
         }
-        
+
         /* Estilos para o conteúdo principal */
         main {
-            padding: 0 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 24px 20px;
         }
 
-        h2 {
-            font-size: 24px;
+        h1 {
+            font-size: 28px;
             text-align: center;
-            margin: 20px 0;
+            margin: 12px 0 20px;
         }
 
         p {
@@ -119,7 +160,7 @@
             font-size: 14px;
             color: #555;
         }
-        
+
         footer a img {
             height: 30px;
             width: auto;
@@ -133,16 +174,16 @@
             }
 
             .menu-toggle {
-                display: block; /* Exibe o botão no mobile */
+                display: block;
             }
 
             nav {
                 width: 100%;
-                display: none; /* Esconde a nav por padrão no mobile */
+                display: none;
             }
 
             nav.active {
-                display: block; /* Mostra quando ativado via JavaScript */
+                display: block;
             }
 
             nav ul {
@@ -166,18 +207,17 @@
 <body>
 
     <header>
-        <i>
-            <h1>Juliano <img src="./img/zanoni.1.png" alt="Logo Juliano Zanoni"></h1>
-        </i>
+        <a class="brand" href="https://zanoniweb.github.io/jzdesenvolvedorweb/">
+            Juliano <img src="./img/zanoni.1.png" alt="Logo de Juliano Zanoni">
+        </a>
 
-        <!-- Botão Hambúrguer -->
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
 
-        <nav id="nav-menu">
+        <nav id="nav-menu" aria-label="Menu principal">
             <ul>
                 <li><a href="contato.html">Contato</a></li>
                 <li><a href="formacao.html">Formações Profissionais</a></li>
-                <li><a href="acesso.html">Geração Contrato</a></li>
+                <li><a href="acesso.html" rel="nofollow">Geração Contrato</a></li>
                 <li><a href="projetos.html">Projetos</a></li>
                 <li><a href="sobremim.html">Sobre Mim</a></li>
             </ul>
@@ -185,37 +225,32 @@
     </header>
 
     <main>
-        <h2>Desenvolvedor: Juliano Zanoni</h2>
+        <h1>Juliano Zanoni — Desenvolvedor Web e de Sistemas</h1>
 
-        <p><b>Áreas de atuação em programação:</b> Web designer, desenvolvimento de programas e bancos de dados.</p>
-        <p><b>Linguagens utilizadas:</b> CSS, HTML, Javascript, MySQL, PHP, Python e SQL.</p>
-        <p><b>Programas utilizados:</b> MariaDB e Visual Studio Code.</p>
-        <p>Idealizador e fundador do <b>Portal Zanoni</b> que é um portal web destinado a capacitação humana, ciência e tecnologia em forma de oferta gratuita a sociedade brasileira e mundial.</p>
+        <p><strong>Áreas de atuação em programação:</strong> Web designer, desenvolvimento de programas e bancos de dados.</p>
+        <p><strong>Linguagens utilizadas:</strong> CSS, HTML, JavaScript, MySQL, PHP, Python e SQL.</p>
+        <p><strong>Programas utilizados:</strong> MariaDB e Visual Studio Code.</p>
+        <p>Idealizador e fundador do <strong>Portal Zanoni</strong>, um portal web destinado à capacitação humana, ciência e tecnologia em oferta gratuita à sociedade brasileira e mundial.</p>
     </main>
 
     <footer>
-        <p>© 2025 Web Site Profissional (W. S. P.). Todos os direitos reservados a Juliano.</p>
-        <a href="https://github.com/zanoniweb" target="_blank" rel="noopener">
+        <p>© 2026 Web Site Profissional (W. S. P.). Todos os direitos reservados a Juliano Zanoni.</p>
+        <a href="https://github.com/zanoniweb" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Juliano Zanoni">
             <img src="./img/github.png" alt="GitHub">
         </a>
-        <a href="https://www.linkedin.com/in/juliano-zanoni-6777852bb" target="_blank" rel="noopener">
+        <a href="https://www.linkedin.com/in/juliano-zanoni-6777852bb" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Juliano Zanoni">
             <img src="./img/linkedin.png" alt="LinkedIn">
         </a>
     </footer>
 
-    <!-- Script para alternar a exibição do menu no clique -->
     <script>
         const menuToggle = document.getElementById('menu-toggle');
         const navMenu = document.getElementById('nav-menu');
 
         menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            // Alterna o ícone entre ☰ e ✕
-            if (navMenu.classList.contains('active')) {
-                menuToggle.textContent = '✕';
-            } else {
-                menuToggle.textContent = '☰';
-            }
+            const isOpen = navMenu.classList.toggle('active');
+            menuToggle.textContent = isOpen ? '✕' : '☰';
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
         });
     </script>
 </body>
